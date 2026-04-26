@@ -1,0 +1,380 @@
+{
+  "users": [
+    {
+      "userId": "u1001",
+      "name": "Demo Student",
+      "email": "demo@gmail.com",
+      "password": "123456"
+    },
+    {
+      "userId": "u1777186902537",
+      "name": "deep",
+      "email": "choudhary07072005@gmail.com",
+      "password": "12345678"
+    },
+    {
+      "userId": "u1777187086281",
+      "name": "c",
+      "email": "ddf",
+      "password": "d"
+    },
+    {
+      "userId": "u1777188145862",
+      "name": "fck",
+      "email": "me",
+      "password": "very hard"
+    },
+    {
+      "userId": "u1777188783412",
+      "name": "d",
+      "email": "d",
+      "password": "ff"
+    },
+    {
+      "userId": "u1777189968980",
+      "name": "d",
+      "email": "c",
+      "password": "d"
+    },
+    {
+      "userId": "u1777190934142",
+      "name": "d",
+      "email": "e",
+      "password": "f"
+    },
+    {
+      "userId": "u1777191198918",
+      "name": "g",
+      "email": "df",
+      "password": "d"
+    },
+    {
+      "userId": "u1777191307974",
+      "name": "s",
+      "email": "ds",
+      "password": "d"
+    },
+    {
+      "userId": "u1777196778502",
+      "name": "krish",
+      "email": "krish@gmail.com",
+      "password": "krish202730"
+    }
+  ],
+  "learningContent": [
+    {
+      "contentId": "java101",
+      "topic": "Learn Java",
+      "type": "video",
+      "title": "Java Basics",
+      "difficulty": "Easy",
+      "duration": 8,
+      "videoUrl": "https://www.youtube.com/embed/eIrMbAQSU34",
+      "notes": "Java is an object oriented programming language. It uses classes, objects, variables, methods and loops to build programs.",
+      "questions": [
+        {
+          "question": "Java is mainly which type of language?",
+          "options": [
+            "Object oriented",
+            "Only markup",
+            "Database"
+          ],
+          "answer": "Object oriented"
+        },
+        {
+          "question": "Which keyword is used to create a class in Java?",
+          "options": [
+            "class",
+            "function",
+            "style"
+          ],
+          "answer": "class"
+        },
+        {
+          "question": "Which method runs first in a Java program?",
+          "options": [
+            "main",
+            "start",
+            "run"
+          ],
+          "answer": "main"
+        },
+        {
+          "question": "Which symbol is used to end most Java statements?",
+          "options": [
+            ";",
+            ".",
+            ","
+          ],
+          "answer": ";"
+        },
+        {
+          "question": "Which data type stores true or false?",
+          "options": [
+            "boolean",
+            "int",
+            "String"
+          ],
+          "answer": "boolean"
+        }
+      ]
+    },
+    {
+      "contentId": "front101",
+      "topic": "Learn Frontend",
+      "type": "video",
+      "title": "HTML CSS JavaScript Basics",
+      "difficulty": "Easy",
+      "duration": 10,
+      "videoUrl": "https://www.youtube.com/embed/G3e-cpL7ofc",
+      "notes": "Frontend is the part of a website users see. HTML gives structure, CSS gives design and JavaScript adds logic.",
+      "questions": [
+        {
+          "question": "HTML is used for what?",
+          "options": [
+            "Page structure",
+            "Server only",
+            "Database"
+          ],
+          "answer": "Page structure"
+        },
+        {
+          "question": "CSS is used for what?",
+          "options": [
+            "Styling",
+            "Storing data",
+            "Making APIs"
+          ],
+          "answer": "Styling"
+        },
+        {
+          "question": "JavaScript is used for what in frontend?",
+          "options": [
+            "Interactivity",
+            "Only images",
+            "Only text color"
+          ],
+          "answer": "Interactivity"
+        },
+        {
+          "question": "Which tag is used for a button?",
+          "options": [
+            "button",
+            "btn",
+            "click"
+          ],
+          "answer": "button"
+        },
+        {
+          "question": "React is mainly used to build what?",
+          "options": [
+            "User interfaces",
+            "Operating systems",
+            "Antivirus"
+          ],
+          "answer": "User interfaces"
+        }
+      ]
+    },
+    {
+      "contentId": "back101",
+      "topic": "Learn Backend",
+      "type": "video",
+      "title": "Node Express Backend Basics",
+      "difficulty": "Easy",
+      "duration": 9,
+      "videoUrl": "https://www.youtube.com/embed/L72fhGm1tfE",
+      "notes": "Backend handles server logic, login, APIs and database work. In this project Express is used to create backend routes.",
+      "questions": [
+        {
+          "question": "Backend code mainly runs where?",
+          "options": [
+            "Server",
+            "Only browser",
+            "Keyboard"
+          ],
+          "answer": "Server"
+        },
+        {
+          "question": "Express is used with which language?",
+          "options": [
+            "JavaScript",
+            "HTML",
+            "CSS"
+          ],
+          "answer": "JavaScript"
+        },
+        {
+          "question": "Which route is used for login in this project?",
+          "options": [
+            "/login",
+            "/style",
+            "/image"
+          ],
+          "answer": "/login"
+        },
+        {
+          "question": "APIs commonly send data in which format?",
+          "options": [
+            "JSON",
+            "MP3",
+            "JPG only"
+          ],
+          "answer": "JSON"
+        },
+        {
+          "question": "Database is used to store what?",
+          "options": [
+            "Project data",
+            "Only colors",
+            "Only buttons"
+          ],
+          "answer": "Project data"
+        }
+      ]
+    },
+    {
+      "contentId": "python101",
+      "topic": "Learn Python",
+      "type": "video",
+      "title": "Python Basics",
+      "difficulty": "Easy",
+      "duration": 8,
+      "videoUrl": "https://www.youtube.com/embed/kqtD5dpn9C8",
+      "notes": "Python is a beginner friendly programming language. It is used for web development, AI, data science and automation.",
+      "questions": [
+        {
+          "question": "Python is popular because it is what?",
+          "options": [
+            "Easy to read",
+            "Only for CSS",
+            "Only for images"
+          ],
+          "answer": "Easy to read"
+        },
+        {
+          "question": "Which function is used to show output in Python?",
+          "options": [
+            "print",
+            "show",
+            "display"
+          ],
+          "answer": "print"
+        },
+        {
+          "question": "Which symbol is used for comments in Python?",
+          "options": [
+            "#",
+            "//",
+            "<!--"
+          ],
+          "answer": "#"
+        },
+        {
+          "question": "Which data type stores text in Python?",
+          "options": [
+            "string",
+            "int",
+            "boolean"
+          ],
+          "answer": "string"
+        },
+        {
+          "question": "Python files commonly end with which extension?",
+          "options": [
+            ".py",
+            ".html",
+            ".css"
+          ],
+          "answer": ".py"
+        }
+      ]
+    },
+    {
+      "contentId": "cpp101",
+      "topic": "Learn C++",
+      "type": "video",
+      "title": "C++ Basics",
+      "difficulty": "Easy",
+      "duration": 9,
+      "videoUrl": "https://www.youtube.com/embed/vLnPwxZdW4Y",
+      "notes": "C++ is a powerful programming language. It is used for system software, games and competitive programming.",
+      "questions": [
+        {
+          "question": "C++ is commonly used for what?",
+          "options": [
+            "System software",
+            "Only styling",
+            "Only database"
+          ],
+          "answer": "System software"
+        },
+        {
+          "question": "Which header is commonly used for input and output?",
+          "options": [
+            "iostream",
+            "style",
+            "express"
+          ],
+          "answer": "iostream"
+        },
+        {
+          "question": "Which statement prints output in C++?",
+          "options": [
+            "cout",
+            "print",
+            "echo"
+          ],
+          "answer": "cout"
+        },
+        {
+          "question": "Which symbol ends most C++ statements?",
+          "options": [
+            ";",
+            ":",
+            "."
+          ],
+          "answer": ";"
+        },
+        {
+          "question": "Which function usually starts a C++ program?",
+          "options": [
+            "main",
+            "start",
+            "open"
+          ],
+          "answer": "main"
+        }
+      ]
+    }
+  ],
+  "userActivity": [
+    {
+      "userId": "u1777189968980",
+      "contentId": "front101",
+      "timeSpent": 1,
+      "quizScore": 20,
+      "correctAnswers": 1,
+      "totalQuestions": 5,
+      "date": "2026-04-26T07:53:32.669Z"
+    },
+    {
+      "userId": "u1777190934142",
+      "contentId": "front101",
+      "timeSpent": 1,
+      "quizScore": 80,
+      "correctAnswers": 4,
+      "totalQuestions": 5,
+      "date": "2026-04-26T08:09:45.491Z"
+    },
+    {
+      "userId": "u1777191307974",
+      "contentId": "java101",
+      "timeSpent": 1,
+      "quizScore": 100,
+      "correctAnswers": 5,
+      "totalQuestions": 5,
+      "date": "2026-04-26T08:16:24.797Z"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickLearn AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>QuickLearn AI</h1>
+      <p>Simple micro-learning recommendation system</p>
+    </div>
+
+    <nav id="topNav" class="hidden">
+      <button id="dashboardBtn" onclick="showDashboard()">Dashboard</button>
+      <button id="learningBtn" onclick="showLearning()">Start Learning</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="authSection">
+      <h2>Login / Register</h2>
+      <input id="name" placeholder="Name">
+      <input id="email" placeholder="Email">
+      <input id="password" type="password" placeholder="Password">
+      <button onclick="register()">Register</button>
+      <button onclick="login()">Login</button>
+      <p id="authMessage"></p>
+    </section>
+
+    <section id="dashboardSection" class="hidden">
+      <h2>Student Dashboard</h2>
+      <p id="welcomeText"></p>
+
+      <div class="progress-box panel">
+        <p>Progress</p>
+        <div class="progress">
+          <div id="progressBar"></div>
+        </div>
+        <p id="progressText"></p>
+      </div>
+
+      <h3>Student Report</h3>
+      <div id="studentReport" class="report-grid"></div>
+
+      <button onclick="showLearning()">Start Learning</button>
+    </section>
+
+    <section id="learningSection" class="hidden">
+      <h2>Start Learning</h2>
+
+      <h3>Recommended for You</h3>
+      <div id="recommendations" class="recommendation-grid"></div>
+
+      <h3>Learning Video and Test</h3>
+      <label for="contentSelect">Select Topic</label>
+      <select id="contentSelect" onchange="showContent()"></select>
+
+      <div id="contentBox"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
